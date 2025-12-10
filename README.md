@@ -12,15 +12,30 @@ git clone https://github.com/MilieuCentrumUtrecht/Telraam.git
 cd Telraam
 ```
 
-Create a conda environment.
+Create a virtual environment. This might take a few seconds.
+Windows:
+```shell
+python -m venv .venv
 ```
-conda env create -f environment.yml
-conda activate telraam
-conda develop .
+iOS/Linux:
+```shell
+python3 -m venv .venv
 ```
 
-Start a notebook server.
+Start the virtual environment on Windows:
+```shell
+.venv\Scripts\activate
 ```
-python -m ipykernel install --user --name=telraam
-jupyter notebook
+iOS/Linux:
+```shell
+source .venv/bin/activate
 ```
+
+To stop the environment:
+```shell
+deactivate
+```
+
+Further reading:
+The official Telraam [API Documentation](https://app.swaggerhub.com/apis-docs/telraam/Telraam-API/1.2.0)
+
